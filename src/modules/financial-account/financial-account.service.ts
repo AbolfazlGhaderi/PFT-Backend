@@ -116,7 +116,14 @@ export class FinancialAccountService {
     }
 
     financialAccount.type = updateFinancialAccountDTO.type ?? financialAccount.type;
-    if (updateFinancialAccountDTO.initialBalance) financialAccount.initialBalance = new Decimal(updateFinancialAccountDTO.initialBalance);
+    if (updateFinancialAccountDTO.initialBalance !== undefined) {
+      const newInitialBalance = new Decimal(updateFinancialAccountDTO.initialBalance);
+      if (!newInitialBalance.equals(financialAccount.initialBalance)) {
+        const delta = newInitialBalance.minus(financialAccount.initialBalance);
+        financialAccount.initialBalance = newInitialBalance;
+        financialAccount.currentBalance = financialAccount.currentBalance.plus(delta);
+      }
+    }
     financialAccount.description = updateFinancialAccountDTO.description ?? financialAccount.description;
     financialAccount.isActive = updateFinancialAccountDTO.isActive ?? financialAccount.isActive;
 
