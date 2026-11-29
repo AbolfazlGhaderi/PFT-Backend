@@ -6,6 +6,7 @@ import { IdT } from '@database/common/types/id.type.js';
 import { ApplyDeletedFilter, PrimaryColumn } from '@database/common/decorators/index.js';
 import { UserSecurityEntity } from './user-security.entity.js';
 import { FinancialAccountEntity } from './financial-account.entity.js';
+import { SubscriptionEntity } from './subscription.entity.js';
 import { UserRepository } from '@database/repositories/user.repository.js';
 import { Collection, EntityRepositoryType, type Rel } from '@mikro-orm/postgresql';
 import { Entity, OneToMany, OneToOne, Property, Unique } from '@mikro-orm/decorators/legacy';
@@ -70,6 +71,9 @@ export class UserEntity {
 
   @OneToMany(() => DebtEntity, debt => debt.user)
   debts?: Rel<DebtEntity>;
+
+  @OneToMany(() => SubscriptionEntity, subscription => subscription.user)
+  subscriptions = new Collection<SubscriptionEntity>(this);
 
   @OneToOne(() => UserSecurityEntity, entity => entity.user, { hidden: true, unique: false })
   security?: Rel<UserSecurityEntity>;

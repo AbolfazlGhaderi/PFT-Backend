@@ -9,3 +9,5 @@ export * from './category-type.enum.js';
 export * from './debt-status.enum.js';
 export * from './debt-type.enum.js';
 export * from './installment-interval.enum.js';
+export * from './subscription-status.enum.js';
+export * from './subscription-interval.enum.js';

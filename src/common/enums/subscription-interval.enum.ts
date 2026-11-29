@@ -1,0 +1,9 @@
+// 1: DAILY, 2: WEEKLY, 3: MONTHLY, 4: QUARTERLY, 5: SEMIANNUALLY, 6: YEARLY
+export enum SubscriptionIntervalENUM {
+  DAILY = 1,
+  WEEKLY = 2,
+  MONTHLY = 3,
+  QUARTERLY = 4,
+  SEMIANNUALLY = 5,
+  YEARLY = 6,
+}

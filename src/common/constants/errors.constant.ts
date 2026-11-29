@@ -238,4 +238,14 @@ export const API_ERROR_CODES = {
     HttpStatusCode: 400,
     errorCode: 2044,
   },
+  SUBSCRIPTION_NOT_FOUND: {
+    message: 'Subscription not found',
+    HttpStatusCode: 404,
+    errorCode: 2046,
+  },
+  SUBSCRIPTION_TRANSACTION_ALREADY_LINKED: {
+    message: 'Transaction is already linked to another subscription',
+    HttpStatusCode: 409,
+    errorCode: 2047,
+  },
 };

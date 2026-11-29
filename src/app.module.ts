@@ -16,6 +16,7 @@ import { DebtPaymentModule } from './modules/debt-payment/debt-payment.module.js
 import { ConfigModule } from './modules/config/config.module.js';
 import { CurrencyModule } from './modules/currency/currency.module.js';
 import { CategoryModule } from './modules/category/category.module.js';
+import { SubscriptionModule } from './modules/subscription/subscription.module.js';
 
 @Module({
   imports: [
@@ -31,6 +32,7 @@ import { CategoryModule } from './modules/category/category.module.js';
     ConfigModule,
     CurrencyModule,
     CategoryModule,
+    SubscriptionModule,
   ],
   controllers: [AppController],
   providers: [AppService, InitializerService],

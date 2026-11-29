@@ -7,3 +7,4 @@ export * from './transaction.entity.js';
 export * from './debt.entity.js';
 export * from './debt-payment.entity.js';
 export * from './config.entity.js';
+export * from './subscription.entity.js';
