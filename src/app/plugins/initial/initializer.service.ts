@@ -172,6 +172,11 @@ export class InitializerService {
           value: 'دریافت وام',
           description: 'ایجاد بدهی از طریق دریافت تسهیلات',
         },
+        {
+          key: 'INCOME_DEBT',
+          value: 'پرداخت بدهی',
+          description: 'پرداخت بدهی هایی که به من داشتند',
+        },
       ],
       expenses: [
         {
@@ -210,6 +215,11 @@ export class InitializerService {
               value: 'کافه و نوشیدنی',
               description: 'کافه، قهوه، آبمیوه و نوشیدنی',
             },
+            {
+              key: 'SNACKS',
+              value: 'تنقلات و خوراکی‌های بسته‌بندی‌شده',
+              description: 'خرید چیپس، پفک، اسنک، شکلات، بیسکویت، آجیل و سایر تنقلات',
+            }
           ],
         },
         {
@@ -246,7 +256,32 @@ export class InitializerService {
             {
               key: 'FURNITURE_APPLIANCES',
               value: 'مبلمان و لوازم خانگی',
-              description: 'خرید یا تعمیر مبلمان و لوازم خانگی',
+              description: 'خرید یا تعمیر مبلمان و لوازم خانگی برقی',
+            },
+            {
+              key: 'KITCHENWARE',
+              value: 'لوازم و ابزار آشپزخانه',
+              description: 'خرید ظروف، قابلمه، سرویس غذاخوری و ابزار آشپزی',
+            },
+            {
+              key: 'TECHNICAL_TOOLS',
+              value: 'ابزار فنی و یراق‌آلات',
+              description: 'خرید ابزار دستی و برقی، پیچ و مهره، قفل و تجهیزات فنی',
+            },
+            {
+              key: 'ELECTRICAL_LIGHTING',
+              value: 'لوازم برقی و روشنایی',
+              description: 'خرید لامپ، سیم و کابل، کلید و پریز، محافظ برق و باتری',
+            },
+            {
+              key: 'CLEANING_SUPPLIES',
+              value: 'مواد شوینده و نظافتی منزل',
+              description: 'خرید مواد شوینده، دستمال و لوازم نظافت خانه',
+            },
+            {
+              key: 'HOME_DECOR',
+              value: 'دکوراسیون و منسوجات خانه',
+              description: 'خرید پرده، فرش، روتختی و وسایل تزیینی منزل',
             },
           ],
         },
@@ -453,8 +488,13 @@ export class InitializerService {
             },
             {
               key: 'SERVICES',
-              value: 'VPN - AI - Software',
+              value: 'AI - Software',
               description: 'خرید نرم‌افزار و مجوز استفاده',
+            },
+            {
+              key: 'VPN',
+              value: 'VPN',
+              description: 'VPN',
             },
             {
               key: 'HOSTING_SERVICES',
